@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b50">
+<title>OroBingo — Bingoo Injifannoo!</title>
+<style>
+:root{--navy:#071b50;--blue:#0b3b9a;--gold:#ffc928;--red:#e63232;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#06143a;color:#fff}
+header{background:#071b50;border-bottom:1px solid #31539b;position:sticky;top:0;z-index:5}
+.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{font-size:25px;font-weight:900;color:var(--gold);letter-spacing:.5px}.brand span{color:#fff}
+nav{display:flex;gap:20px;align-items:center}nav a{color:#fff;text-decoration:none;font-size:14px}
+select{background:#102d70;color:#fff;border:1px solid #6984c4;border-radius:8px;padding:9px}
+.btn{display:inline-block;background:linear-gradient(120deg,#ffe46a,#ffb900);color:#09245e;font-weight:900;text-decoration:none;border:0;border-radius:28px;padding:14px 24px;box-shadow:0 5px 0 #b87900;cursor:pointer}
+.hero{padding:54px 0 44px;background:radial-gradient(ellipse at 50% 0%,#1d58c2 0,#0a2b78 42%,#06143a 82%);text-align:center}
+.logo{width:min(650px,100%);height:auto;display:block;margin:0 auto 22px;border-radius:16px}
+h1{font-size:clamp(34px,6vw,62px);margin:10px 0;color:var(--gold);text-shadow:0 3px 0 #713f00}
+.tag{font-size:clamp(19px,3vw,27px);font-weight:800;margin:8px 0 14px}.sub{color:#dce7ff;max-width:680px;margin:0 auto 25px;line-height:1.6}
+.section{padding:42px 0}.section h2{text-align:center;color:var(--gold);font-size:30px;margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:linear-gradient(145deg,#102e76,#091b4b);border:1px solid #4265ad;border-radius:16px;padding:22px;text-align:center;min-height:130px}
+.icon{font-size:30px}.card h3{margin:10px 0 5px}.muted{color:#b9c9eb;font-size:14px;line-height:1.5}
+.prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.prize{border:1px solid #d6a51a;border-radius:16px;padding:22px;text-align:center;background:#0d2867}
+.prize strong{display:block;font-size:32px;color:var(--gold);margin:8px}
+.how{max-width:760px;margin:auto;line-height:1.9;color:#e1eaff}
+footer{padding:28px 0;background:#030d29;text-align:center;color:#b9c9eb;font-size:13px}
+.notice{background:#fff4d2;color:#513800;border-radius:12px;padding:13px 16px;margin:24px auto 0;max-width:850px;font-size:13px;line-height:1.5}
+@media(max-width:760px){nav{gap:10px}nav a{display:none}.cards{grid-template-columns:repeat(2,1fr)}.prizes{grid-template-columns:1fr}.nav{flex-wrap:wrap}.brand{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="brand">Oro<span>Bingo</span></div>
+<nav><a href="#home" data-om="Jalqaba" data-en="Home" data-am="መነሻ">Jalqaba</a><a href="#how" data-om="Akkaataa taphaa" data-en="How to play" data-am="እንዴት መጫወት እንደሚቻል">Akkaataa taphaa</a><a href="#prizes" data-om="Badhaasa" data-en="Prizes" data-am="ሽልማቶች">Badhaasa</a></nav>
+<select id="lang" aria-label="Choose language"><option value="om">Afaan Oromoo</option><option value="en">English</option><option value="am">አማርኛ</option></select>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap">
+<img class="logo" src="orobingo-logo.png" alt="OroBingo logo" onerror="this.style.display='none'">
+<h1>OroBingo</h1>
+<p class="tag" data-om="Bingoo Injifannoo!" data-en="Bingo. Your chance to win!" data-am="ቢንጎ። የማሸነፍ እድልዎ!">Bingoo Injifannoo!</p>
+<p class="sub" data-om="Tapha 75-Ball Bingo taphadhu. Seera taphaa hubadhu; carraa badhaasa argachuuf qophii ta'i." data-en="Play 75-ball Bingo. Learn the rules and get ready for your chance to win prizes." data-am="75 ኳስ ቢንጎ ይጫወቱ። ደንቦቹን ይረዱና ለሽልማት እድልዎ ይዘጋጁ።">Tapha 75-Ball Bingo taphadhu. Seera taphaa hubadhu; carraa badhaasa argachuuf qophii ta'i.</p>
+<a class="btn" href="#how" data-om="PLAY NOW" data-en="PLAY NOW" data-am="አሁን ይጫወቱ">PLAY NOW</a>
+<div class="notice" data-om="Yaadachiisa: Kun fakkeenya fuula website ti. Taphni maallaqa qabuu hanga hayyama, kaffaltii, nageenya fi sirni mirkaneessaa qophaa'utti hin banamu." data-en="Notice: This is a website preview. Real-money play will not open until licensing, payment, security and verification systems are confirmed." data-am="ማስታወሻ፦ ይህ የድረ-ገጽ ቅድመ እይታ ነው። የገንዘብ ጨዋታ የፈቃድ፣ የክፍያ፣ የደህንነትና የማረጋገጫ ስርዓቶች እስኪዘጋጁ አይጀምርም።">Yaadachiisa: Kun fakkeenya fuula website ti. Taphni maallaqa qabuu hanga hayyama, kaffaltii, nageenya fi sirni mirkaneessaa qophaa'utti hin banamu.</div>
+</div></section>
+<section class="section wrap"><h2 data-om="OroBingo maal qaba?" data-en="Discover OroBingo" data-am="OroBingoን ይወቁ">OroBingo maal qaba?</h2>
+<div class="cards">
+<div class="card"><div class="icon">🎟️</div><h3 data-om="Kaardii Bingo" data-en="Bingo cards" data-am="የቢንጎ ካርዶች">Kaardii Bingo</h3><div class="muted" data-om="Kaardii tokko 10 Birr" data-en="10 Birr per card" data-am="አንድ ካርድ 10 ብር">Kaardii tokko 10 Birr</div></div>
+<div class="card"><div class="icon">🎮</div><h3 data-om="Tapha 75-Ball" data-en="75-ball game" data-am="75 ኳስ ጨዋታ">Tapha 75-Ball</h3><div class="muted" data-om="Tapha sirna qabeessa" data-en="Structured gameplay" data-am="በሥርዓት የተዘጋጀ ጨዋታ">Tapha sirna qabeessa</div></div>
+<div class="card"><div class="icon">🏆</div><h3 data-om="Badhaasa" data-en="Prizes" data-am="ሽልማቶች">Badhaasa</h3><div class="muted" data-om="Seera ifa ta'een" data-en="With clear rules" data-am="ግልጽ ደንቦች">Seera ifa ta'een</div></div>
+<div class="card"><div class="icon">📱</div><h3 data-om="Bilbila fi Kompiitara" data-en="Mobile & desktop" data-am="ሞባይል እና ኮምፒውተር">Bilbila fi Kompiitara</h3><div class="muted" data-om="Bakka kamirraayyuu seeni" data-en="Access from your devices" data-am="ከመሣሪያዎችዎ ይግቡ">Bakka kamirraayyuu seeni</div></div>
+</div></section>
+<section class="section wrap" id="prizes"><h2 data-om="Qoodinsa badhaasaa" data-en="Prize distribution" data-am="የሽልማት ክፍፍል">Qoodinsa badhaasaa</h2>
+<div class="prizes"><div class="prize">🥇<strong>50%</strong><span data-om="Injifataa 1ffaa" data-en="1st winner" data-am="1ኛ አሸናፊ">Injifataa 1ffaa</span></div><div class="prize">🥈<strong>30%</strong><span data-om="Injifataa 2ffaa" data-en="2nd winner" data-am="2ኛ አሸናፊ">Injifataa 2ffaa</span></div><div class="prize">🥉<strong>20%</strong><span data-om="Injifataa 3ffaa" data-en="3rd winner" data-am="3ኛ አሸናፊ">Injifataa 3ffaa</span></div></div>
+<p class="muted" style="text-align:center" data-om="Qoodinsi kun karoora badhaasaa irratti waliigalame dha; shallaggiin dhumaa seera taphaa keessatti ifatti ibsama." data-en="This is the proposed prize split; final calculations will be stated clearly in the official game rules." data-am="ይህ የታቀደው የሽልማት ክፍፍል ነው፤ የመጨረሻ ስሌቱ በጨዋታ ደንቦች ውስጥ በግልጽ ይገለጻል።">Qoodinsi kun karoora badhaasaa irratti waliigalame dha; shallaggiin dhumaa seera taphaa keessatti ifatti ibsama.</p>
+</section>
+<section class="section wrap" id="how"><h2 data-om="Akkaataa itti taphatan" data-en="How to play" data-am="እንዴት መጫወት እንደሚቻል">Akkaataa itti taphatan</h2><div class="how">
+<p data-om="1. Afaan kee filadhu. 2. Odeeffannoo taphataa kee mirkaneessi. 3. Kaardii barbaadde filadhu. 4. Kaffaltii mirkaneessi. 5. Admin yeroo taphaa beeksisu irratti tapha seeni. 6. Injifannoon yoo mirkanaa'e badhaasni wallet kee irratti galmaa'a." data-en="1. Choose your language. 2. Verify your player details. 3. Select your cards. 4. Complete payment verification. 5. Join when the admin announces a round. 6. Verified winnings are recorded in your wallet." data-am="1. ቋንቋዎን ይምረጡ። 2. የተጫዋች መረጃዎን ያረጋግጡ። 3. ካርዶችን ይምረጡ። 4. ክፍያዎን ያረጋግጡ። 5. አስተዳዳሪው ዙር ሲያስታውቅ ይቀላቀሉ። 6. የተረጋገጠ ሽልማት በዋሌትዎ ይመዘገባል።">1. Afaan kee filadhu. 2. Odeeffannoo taphataa kee mirkaneessi. 3. Kaardii barbaadde filadhu. 4. Kaffaltii mirkaneessi. 5. Admin yeroo taphaa beeksisu irratti tapha seeni. 6. Injifannoon yoo mirkanaa'e badhaasni wallet kee irratti galmaa'a.</p>
+</div></section>
+</main>
+<footer><div class="wrap">© OroBingo — Bingoo Injifannoo! <br><br><span data-om="Seera taphaa, umurii hayyamame fi tajaajila gargaarsaa yeroo banamu ni dabalamu." data-en="Official rules, age requirements and support details will be published before launch." data-am="የጨዋታ ደንቦች፣ የዕድሜ መስፈርቶችና የድጋፍ መረጃ ከመጀመሩ በፊት ይታተማሉ።">Seera taphaa, umurii hayyamame fi tajaajila gargaarsaa yeroo banamu ni dabalamu.</span></div></footer>
+<script>
+const selector=document.getElementById('lang');
+selector.addEventListener('change',()=>{const lang=selector.value;document.documentElement.lang=lang;
+document.querySelectorAll('[data-'+lang+']').forEach(el=>{el.textContent=el.getAttribute('data-'+lang);});
+});
+</script>
+</body></html>
